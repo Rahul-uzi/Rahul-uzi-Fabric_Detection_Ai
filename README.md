@@ -27,31 +27,32 @@ FabricAI is a smart fabric recognition web app. Users can upload a fabric image,
 
 ### Home / Hero Section
 
-![FabricAI screenshot 1](https://github.com/user-attachments/assets/8b3972c6-b63a-4e1d-8036-cb85974c58e6)
+<img width="1902" height="1078" alt="Screenshot 2026-05-10 201445" src="https://github.com/user-attachments/assets/72e8e9ef-f247-460a-8b09-e937cdb24025" />
 
 ### Upload Interface
 
-![FabricAI screenshot 2](https://github.com/user-attachments/assets/eec08ce4-a486-4dad-b95c-123287c165e4)
+<img width="1901" height="1077" alt="Screenshot 2026-05-10 201506" src="https://github.com/user-attachments/assets/00880208-d3a7-4c9b-a161-b861c0021414" />
 
 ### Results Section
 
-![FabricAI screenshot 3](https://github.com/user-attachments/assets/0ccf3c69-3b41-4fa7-acc1-e498020b5629)
+<img width="1901" height="1077" alt="Screenshot 2026-05-10 201520" src="https://github.com/user-attachments/assets/62369487-272b-4b10-bd4a-cdf654d1780a" />
 
 ### How It Works
 
-![FabricAI screenshot 4](https://github.com/user-attachments/assets/7b1062b4-cd29-44ed-918f-3ac9847fd496)
+<img width="1901" height="1075" alt="Screenshot 2026-05-10 201538" src="https://github.com/user-attachments/assets/000773b5-e766-4cc6-9c77-e28a1d84b4bf" />
 
 ### About / Details
 
-![FabricAI screenshot 5](https://github.com/user-attachments/assets/79c20906-1ea3-4a97-8b5d-f2eebc286ca2)
+<img width="1900" height="1077" alt="Screenshot 2026-05-10 201554" src="https://github.com/user-attachments/assets/7f69fbd9-a4ea-4c2a-84aa-1ca5e88bd877" />
 
 ### Pricing / Contact
 
-![FabricAI screenshot 6](https://github.com/user-attachments/assets/9d39a518-586a-4b15-88e8-c71bebfc750a)
+<img width="1897" height="1078" alt="Screenshot 2026-05-10 201605" src="https://github.com/user-attachments/assets/cbaa3a7a-3a5c-4f6c-86f0-e46ad0a3ecd2" />
 
-### Footer / Final View
+### Dark Mode
 
-![FabricAI screenshot 7](https://github.com/user-attachments/assets/fe43abfc-28a4-4375-9b53-7b98c33e05e6)
+<img width="1896" height="1078" alt="Screenshot 2026-05-10 201624" src="https://github.com/user-attachments/assets/0ae4d81f-bfe2-488a-9692-21fe8c54d9cd" />
+
 
 ## Frontend Workflow
 
